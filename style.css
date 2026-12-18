@@ -1,0 +1,386 @@
+*{
+    font-weight:bold;
+}
+
+.container{
+    background-color: white;
+    display:flex;
+    justify-content: space-between;
+}
+.links{
+    background-color: white;
+    list-style-type: none;
+    display:flex;
+    gap:40px;
+    font-size:25px ;
+    padding:0;
+    align-items: centre;
+    color:purple;
+}
+.a{
+    font-size:15px;
+    border-radius:30px; 
+    padding:5px; 
+    color:purple;
+    border-color: 2px solid purple;
+    height:40px;
+    width:80px;
+}
+.b{
+    font-size:15px;
+    border-radius: 30px;
+    padding:15ps;
+    background-color: green;
+    color:white;
+    height:40px;
+    width:80px;
+}
+
+.left{
+    width:350pxpx;
+    height:80px;
+    padding-top:70px;
+    padding-left: 70px;
+    
+    
+}
+.one{
+    color:purple;
+    padding-top:5px;
+    margin:0px;
+    
+}
+.two{
+    color:gray;
+    font-size:20px;
+    
+}
+.btn1{
+    font-size: 20px;
+    padding: 15px;
+    border-radius: 30px;
+    background-color: darkgreen;
+    color:white;
+    border:0;
+    width:120px;
+    height:60px;
+    
+    
+}
+.btn2{
+    font-size:18px;
+    padding:15px;
+    border-radius: 30px;
+    border:2px solid darkgreen;
+    color:black;
+    width:130px;
+    height:60px;
+    
+}
+.btn1:hover{
+    background-color:white;
+    color:purple;
+    border:2px solid purple;
+    transition:all 2s linear 0s;
+}
+.btn2:hover{
+    border:2px solid purple;
+
+}
+.box{
+    width:250px;
+    height:auto;
+    border:2px solid black;
+    border-radius: 20px;
+    padding-top:0;
+    padding-bottom:0;
+    display:flex;
+    gap:20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items:centre;
+    border:2px solid whitesmoke;
+
+}
+.four{
+    text-align:center;
+    color:purple;
+    padding-top:50px;   
+}
+.tweleve{
+    text-align:center;
+    color:purple;
+    padding-top:150px; 
+    margin-top: -20px;  
+}
+.five{
+    text-align:center;
+    width:50px;
+    height:50px;
+    border:none;
+    border-radius:50%;
+    font-size:30px;
+    background-color:green;
+    padding:0px;
+    margin: 0px;
+}
+.fiv{
+    text-align:center;
+    width:50px;
+    height:50px;
+    border:none;
+    border-radius:50%;
+    font-size:30px;
+    background-color:purple;
+    padding:0px;
+    margin: 0px;
+}
+
+.six{
+    text-align:center;
+    font-size:25px;
+    padding-left:25px;
+    padding-right:10px;
+    padding-bottom:0;
+    padding-top:0;
+    margin:0px;
+}
+.seven{
+    font-size:18px;
+    text-align:center;
+    padding-left:5px;
+    padding-right:5px;
+    padding-bottom:0;
+    padding-top:0;
+    margin:0px;
+}
+.box:hover{
+    transition:all 1s linear 1s;
+}
+.card_container{
+    display:flex;
+    align-items: centre;
+    gap:20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap:50px;
+    padding-top:50px;
+}
+.z{
+    width: 100px;
+    height:2px;
+    border:2px solid black;
+    margin:10px auto;
+    background-color: black;
+    
+
+}
+.zoom{
+    display:flex;
+    align-items: centre;
+    gap:20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap:50px;
+    padding-top: 30px;
+}
+.now{
+    display:flex;
+    justify-content:center;
+    padding: 30px;
+    padding-bottom: 0px;
+}
+.button{
+    font-size:20px;
+    border-radius:30px;
+    padding:10px;
+    background-color: purple;
+    color:white;
+}
+.zero{
+    width:900px;
+    height:310px;
+    border:2px solid white;
+    margin:auto;
+    align-items:centre;
+    text-align: center;
+    border:2px solid whitesmoke;
+
+}
+.first{
+    font-size:60px;
+    text-align:center;
+    margin-top:auto;
+    padding-bottom: 0px;
+    margin:0px;
+}
+.third{
+    padding-top: 0px;
+    padding-bottom: 0px;
+    margin:0px;
+    color:purple;
+}
+.fourth{
+    text-align:centre;
+    color:gray;
+}
+.second{
+    width:400px;
+    height:30px;
+    border:2px solid black;
+    margin:auto;
+    border-radius: 20px;
+    font-size: 20px;
+    color:white;
+    background-color: black;
+    padding-bottom: 2px;
+}
+.ten{
+    width:150px;
+    height:30px;
+    border-radius: 20px;
+    background-color: purple;
+}
+.eleven{
+    text-align: center;
+    font-size: 15px;
+    margin:auto;
+    color:white;
+
+}
+.glass{
+    width:250px;
+    height:auto;
+    border:2px solid black;
+    border-radius: 20px;
+    padding-top:0;
+    padding-bottom:0;
+    display:flex;
+    gap:20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items:centre;
+    border:2px solid whitesmoke;
+
+}
+.vinita{
+    width:auto;
+    height:300px;
+    border:none;
+    text-align:centre;
+    margin: auto;
+    background-color: purple;
+}
+.triveni{
+    font-size:20px;
+}
+.pooji{
+    font-size:15px;
+    padding:0px;
+    margin:0px;
+}
+.abc{
+    width:50px;
+    height:50px;
+    border-radius: 50%;
+    border:2px solid black;
+    text-align: center;
+}
+.def{
+    width:50px;
+    height:50px;
+    border-radius: 50%;
+    border:2px solid black;
+    text-align: center;
+}
+.hij{
+    width:50px;
+    height:50px;
+    border-radius: 50%;
+    border:2px solid black;
+    text-align: center;
+}
+.prop{
+    display:flex;
+    align-items:centre;
+    justify-content: centre;
+    gap:5px;
+    padding:0px;
+}
+.vinita{
+    display:flex;
+    justify-content: content;
+    align-items: centre;
+    gap:40px;
+    padding-left: 20px;
+    padding-top: 10px;
+    text-align:center;
+    padding-left: 250px;
+
+}
+.zef{
+    width:100px;
+    height:30px;
+    font-size:10px;
+    border-radius: 20px;
+    background-color: brown;
+    border:none;
+    color:white;
+}
+.fez{
+    width:100px;
+    height:30px;
+    font-size:10px;
+    border-radius: 20px;
+    background-color:green;
+    color:white;
+    border:none;
+}
+.stay{
+    width:autopx;
+    height:1px;
+    border:1px solid whitesmoke;
+    padding-left: 20px;
+}
+.priya{
+    text-align:center;
+    margin:auto;
+    font-size:20px;
+    background-color: purple;
+}
+.code{
+    width:auto;
+    height:2px;
+    border:2px solid white;
+    background-color: whitesmoke;
+
+}
+.jyothi{
+    color:purple;
+}
+.img{
+    display:flex;
+    align-items:center;
+    justify-content:right;
+    margin: auto;
+    padding-right: 110px;
+    margin-top: -100px;
+    margin-right: 40px;
+
+}
+@media screen and (max-width: 768px) {
+
+    /* .container {
+        flex-direction: column;
+    }
+
+    .content {
+        width: 100%;
+    } */
+
+    .img {
+        width: 100%;
+    }
+}
+
+
